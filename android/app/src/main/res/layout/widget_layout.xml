@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+	android:id="@+id/widget_container"
+	style="@style/Widget.Android.AppWidget.Container"
+	android:layout_width="wrap_content"
+	android:layout_height="match_parent"
+	android:background="@android:color/white"
+	android:theme="@style/Theme.Android.AppWidgetContainer">
+
+	<include layout="@layout/news_widget" />
+
+</RelativeLayout>
